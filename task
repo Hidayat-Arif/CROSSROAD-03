@@ -1,0 +1,28 @@
+Task
+
+view
+-game area 700 x 700 container
+
+rule
+-carline limit per 1 baris line harus 10 mobil
+-trafic light harus di pencet agar berpindah ke hijau kasih delay
+-dari hijau ke merah ada kuning yang menandakan 2 detik lagi ke merah
+
+car
+-game berhenti jika 2 mobil bertabrakan dari arah yang berpotongan ( kasih popout "crash" ) 
+-jika mobil berhasil melewati trafic light dan keluar dari layar +1 point
+-mobil harus bisa mendetect mobil di depan nya dan antri dengan jarak yang aman , tidak stacking dan overlaping
+-mobil harus mengantri depan nya untuk berjalan (jika mobil depan sudah jalan)
+-jika mobil tidak sampai stop line ( harus stop / berhenti )
+-buat mobil menjadi 1 baris
+
+indicator
+-lane indicator mobil di utara mengantri 5 maka (north 5/10) ( jika mobil yang mengantri sudah sampai 10/10 maka muncul pop out "Maximum Queue")
+-scoreboard menampilkan score dan lane indicator ( +1 point per car )
+
+menu
+-start untuk memulai / mulai menspawn mobil
+-pause menghentikan semua mobil
+-reset untuk mereset semua mobil
+
+jika game selesai atau muncul " game over jika = popout crash , maximum " queue maka akan muncul popout untuk display final score dan tombol "Try Again"

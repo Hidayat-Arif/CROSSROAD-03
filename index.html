@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CROSSROADCHAOS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <span class="border">
+        </div>
+        <div class="title">
+            <h1 class="fw-bold fs-2">CROSSROAD CHAOS</h1>
+            <h1 class="fw-bold fs-2">Traffic Simulation</h1>
+        </div>
+            <div class="scoreboard">
+            <div id="ui">
+                <div class="align">
+                    <p class="bg-primary " id="score">Score: 0</p>
+                <div id="indicators">
+                        <div class="indicator">
+                            <label for="north-progress">North</label>
+                            <progress id="north-progress" max="10" value="0"></progress>
+                        </div>
+                        <div class="indicator">
+                            <label for="east-progress">East</label>
+                            <progress id="east-progress" max="10" value="0"></progress>
+                        </div>
+                        <div class="indicator">
+                            <label for="south-progress">South</label>
+                            <progress id="south-progress" max="10" value="0"></progress>
+                        </div>
+                        <div class="indicator">
+                            <label for="west-progress">West</label>
+                            <progress id="west-progress" max="10" value="0"></progress>
+                        </div>
+                    </div>
+                </div>
+                <div id="controls">
+                    <button class="btn btn-primary" id="start-btn">Play</button>
+                    <button class="btn btn-primary" id="pause-btn">Pause</button>
+                    <button class="btn btn-primary" id="reset-btn">Reset</button>
+                </div>
+                <div id="game-container">
+                    <div id="intersection">
+                        <div class="road horizontal-road"></div>
+                        <div class="road vertical-road"></div>
+
+                        <div class="lane-marking horizontal-marking"></div>
+                        <div class="lane-marking vertical-marking"></div>
+
+                        <div class="stop-line north-stop"></div>
+                        <div class="stop-line south-stop"></div>
+                        <div class="stop-line east-stop"></div>
+                        <div class="stop-line west-stop"></div>
+
+                        <div class="traffic-light" id="light-north" style="left: 265px; top: 500px;">
+                            <div class="light" id="north-red"></div>
+                            <div class="light" id="north-yellow"></div>
+                            <div class="light" id="north-green"></div>
+                        </div>
+                        <div class="traffic-light" id="light-south" style="left: 405px; top: 110px;">
+                            <div class="light" id="south-red"></div>
+                            <div class="light" id="south-yellow"></div>
+                            <div class="light" id="south-green"></div>
+                        </div>
+                        <div class="traffic-light" id="light-east" style="left: 110px; top: 265px;">
+                            <div class="light" id="east-red"></div>
+                            <div class="light" id="east-yellow"></div>
+                            <div class="light" id="east-green"></div>
+                        </div>
+                        <div class="traffic-light" id="light-west" style="left: 560px; top: 345px;">
+                            <div class="light" id="west-red"></div>
+                            <div class="light" id="west-yellow"></div>
+                            <div class="light" id="west-green"></div>
+                        </div>
+                    </div>
+                    <div id="game-modal" style="display: none;">
+                        <div id="modal-content">
+                            <p id="modal-message"></p>
+                            <button id="modal-ok-btn">OK</button>
+                        </div>
+                    </div>
+                </div>
+    </span>
+</body>
+<script src="script.js"></script>
+
+</html>

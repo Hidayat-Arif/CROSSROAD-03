@@ -1,0 +1,198 @@
+        * {
+            color: rgb(252, 252, 252);
+        }
+        
+        p {
+            color: #000;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: black;
+        }
+
+        canvas {
+            border: 2px solid #000;
+            background-color: #dee0e0;
+        }
+
+        #align {
+            align-items: center;
+        }
+
+        #title {
+            align-items: center;
+        }
+
+        #intersection {
+            position: relative;
+            width: 700px;
+            height: 700px;
+            border: 2px solid #000;
+            background-color: #fff;
+        }
+        .road {
+            position: absolute;
+            background-color: #666;
+        }
+        .horizontal-road {
+            width: 100%;
+            height: 200px;
+            top: 250px;
+        }
+        .vertical-road {
+            width: 200px;
+            height: 100%;
+            left: 250px;
+        }
+        .lane-marking {
+            position: absolute;
+            background-color: #fff;
+            opacity: 0.8;
+        }
+        .horizontal-marking {
+            width: 100%;
+            height: 2px;
+            top: 350px;
+        }
+        .vertical-marking {
+            width: 2px;
+            height: 100%;
+            left: 350px;
+        }
+        .stop-line {
+            position: absolute;
+            background-color: #fff;
+            height: 4px;
+        }
+        .north-stop {
+            width: 200px;
+            top: 450px;
+            left: 250px;
+        }
+        .south-stop {
+            width: 200px;
+            top: 246px;
+            left: 250px;
+        }
+        .east-stop {
+            width: 4px;
+            height: 200px;
+            top: 250px;
+            left: 246px;
+        }
+        .west-stop {
+            width: 4px;
+            height: 200px;
+            top: 250px;
+            left: 450px;
+        }
+        .traffic-light {
+            position: absolute;
+            width: 30px;
+            height: 90px;
+            background-color: #000;
+            border-radius: 5px;
+        }
+        .light {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            margin: 5px auto;
+            background-color: #333;
+        }
+        .car {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            border-radius: 3px;
+        }
+
+        #game-modal {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+        }
+
+        #modal-content {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            color: black;
+        }
+
+        #modal-ok-btn {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #modal-ok-btn:hover {
+            background-color: #0056b3;
+        }
+
+        .indicator {
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+
+        .indicator label {
+            width: 50px;
+            font-size: 14px;
+            color: whitesmoke;
+        }
+
+        progress {
+            width: 100px;
+            height: 20px;
+            margin-left: 10px;
+        }
+
+        progress::-webkit-progress-bar {
+            background-color: #333;
+            border-radius: 10px;
+        }
+
+        progress::-webkit-progress-value {
+            background-color: #007bff;
+            border-radius: 10px;
+        }
+
+        progress::-moz-progress-bar {
+            background-color: #007bff;
+            border-radius: 10px;
+        }
+
+        .car-north {
+            background-color: red;
+        }
+
+        .car-east {
+            background-color: blue;
+        }
+
+        .car-south {
+            background-color: green;
+        }
+
+        .car-west {
+            background-color: yellow;
+        }
+        
